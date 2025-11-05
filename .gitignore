@@ -1,0 +1,76 @@
+# ----------------------------------------------------------------------
+# Arquivos de Sistema Operacional (OS)
+# ----------------------------------------------------------------------
+.DS_Store             # Arquivos gerados pelo macOS
+Thumbs.db             # Arquivos gerados pelo Windows
+
+# ----------------------------------------------------------------------
+# Dependências e Módulos
+# ----------------------------------------------------------------------
+/node_modules         # Pasta principal de dependências do Node.js
+/jspm_packages/
+package-lock.json     # Use apenas se você preferir usar yarn.lock ou pnpm-lock.yaml
+yarn.lock             # Remova se você usar npm ou pnpm
+.npm                  # Cache do npm
+
+# ----------------------------------------------------------------------
+# Arquivos de Compilação (TypeScript/JavaScript)
+# ----------------------------------------------------------------------
+#
+# Assumindo que o "outDir" no seu tsconfig.json é 'dist'
+#
+/dist/                # Diretório de output da compilação do TypeScript
+/build/               # Diretório de output alternativo
+*.tsbuildinfo         # Cache de compilação do TypeScript (incremental)
+
+# Ignore arquivos .js no diretório 'src' se você compilar para 'dist'
+# Se a compilação for feita no mesmo diretório 'src', remova esta linha:
+# src/**/*.js
+# src/**/*.map
+
+
+# ----------------------------------------------------------------------
+# Variáveis de Ambiente e Configurações
+# ----------------------------------------------------------------------
+# Arquivos que contêm segredos, chaves de API, etc.
+.env                  # Arquivo principal de variáveis de ambiente
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Você pode incluir um arquivo de exemplo, se desejar:
+# !.env.example 
+
+# ----------------------------------------------------------------------
+# Logs e Debug
+# ----------------------------------------------------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json # Relatórios de diagnóstico do Node.js
+
+# ----------------------------------------------------------------------
+# Arquivos de Cobertura de Testes
+# ----------------------------------------------------------------------
+/coverage             # Diretório de relatórios de cobertura (ex: Istanbul)
+.nyc_output           # Arquivos de output do NYC
+
+# ----------------------------------------------------------------------
+# Configurações de IDEs (Editores)
+# ----------------------------------------------------------------------
+# VS Code
+.vscode/              # Remova esta linha se você quiser compartilhar configs básicas (ex: settings.json, launch.json)
+# *.code-workspace
+
+# JetBrains / WebStorm / IntelliJ
+.idea/
+
+# ----------------------------------------------------------------------
+# Arquivos Gerados Pelo gRPC
+# ----------------------------------------------------------------------
+# Se você estiver gerando código gRPC do Protobuf automaticamente
+# através de scripts ou ferramentas, o output deve ser ignorado.
+# Exemplo:
+# /src/grpc/proto-gen/
